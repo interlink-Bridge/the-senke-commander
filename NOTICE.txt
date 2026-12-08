@@ -1,0 +1,6 @@
+THE SENKE COMMANDER 1.0
+Copyright (c) 2026 Alexanja Senke
+
+Program code and accompanying software documentation: MIT (see LICENSE.txt).
+The product name, logo, TSC.png, TSC.ico and embedded branding are excluded from the MIT grant. Permission is granted to redistribute the unmodified branding solely as part of the unmodified official software package. No permission is granted to imply endorsement or use the branding for modified versions. For modified builds, replace the branding resources with your own.
+Independent DOS-inspired implementation; no affiliation with Norton or Total Commander claimed.

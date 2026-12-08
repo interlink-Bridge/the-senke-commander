@@ -1,0 +1,17 @@
+THE SENKE COMMANDER 1.0 RC3.1 — INTERNAL TEST ONLY
+1. BUILD_X64.cmd: BUILD_X64_OK erforderlich. EXE neu starten; Titel v1.0 RC3.1.
+2. TESTDATEN.ps1 in PowerShell ausführen; erzeugt ausschließlich neue Testdaten im TEMP.
+3. Beide Testpfade per Strg+G öffnen. F5 Probe.txt mit SHA-256; beide Hashes via Get-FileHash vergleichen.
+4. F5 Konflikt.txt: Überspringen -> bestehende Zieldatei unverändert; bei Mehrfachauswahl Teilresultat statt Vollerfolg. Neuer Name -> beide Versionen vorhanden.
+5. F5 Leer.bin und Unterordner; Größen und Inhalte kontrollieren.
+6. Größere entbehrliche Testdatei kopieren, Pause/Weiter und Abbruch prüfen; keine Erfolgsmeldung bei Abbruch, Quelle erhalten. Teilordner ggf. manuell prüfen.
+7. F6 auf demselben lokalen Laufwerk: Testdatei muss am Ziel und nicht mehr in Quelle liegen. F6 über Laufwerksgrenze: nur Kopie, Quelle bleibt, Teilresultat.
+8. Reparse-Point bei Dateioperationen ablehnen; normale Junction-Navigation weiterhin möglich.
+9. F8 nur Testdateien, Papierkorb kontrollieren. Kein Test mit echten Daten.
+10. Neustart: Fensterpfade, Favoriten, Ansichten prüfen. Netzlaufwerk nur mit entbehrlichen Testdaten; Verbindungsabbruch kann Windows-I/O blockieren.
+11. ZIP packen/entpacken und F3; vorhandene Ziele dürfen nicht überschrieben werden.
+12. Vor externer Freigabe: Ergebnisse dokumentieren, Lizenz/Name prüfen, separate Freigabe.
+Grenzen: keine ACL-/ADS-Vollkopie, keine Absicherung gegen gleichzeitige feindliche Dateisystemänderungen, kein automatisches Überschreiben, keine vollständige Cross-Volume-Move-Funktion. Kein Sicherheitszertifikat.
+
+13. Optionen > Über: Name, RC3.1, x64, Logo; ESC/OK. EXE-Icon und Taskleiste prüfen.
+14. Zielkonflikt: ESC/Abbrechen belässt Quelle und Ziel unverändert. Überspringen / Umbenennen einzeln prüfen; leere Eingabe oder ESC bricht ab.
